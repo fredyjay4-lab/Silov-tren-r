@@ -1,0 +1,22 @@
+node_modules/
+nutrition-ai-src/node_modules/
+nutrition-ai-src/app/public/ort/
+
+
+# Android build output and local machine settings
+www/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/captures/
+android/.externalNativeBuild/
+android/.cxx/
+*.jks
+*.keystore
+dist/
+
+# Private user backups and generated Android assets
+backups/
+android/app/src/main/assets/

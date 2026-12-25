@@ -1,0 +1,8 @@
+{
+  "appId": "cz.ironcoach.app",
+  "appName": "IRON COACH",
+  "webDir": "www",
+  "android": {
+    "path": "android"
+  }
+}

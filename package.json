@@ -1,0 +1,24 @@
+{
+  "name": "iron-coach",
+  "version": "51.0.0",
+  "private": true,
+  "description": "Offline-first Czech strength training coach",
+  "scripts": {
+    "test": "node --test tests/coach-engine.test.js tests/ui-smoke.cjs",
+    "build:web": "node scripts/build-web.mjs",
+    "android:sync": "npm run build:web && cap sync android",
+    "android:open": "cap open android",
+    "android:debug": "bash scripts/build-android.sh"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.6.11",
+    "jsdom": "^31.3.0"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/core": "^7.6.11"
+  },
+  "overrides": {
+    "tar": "8.2.1"
+  }
+}
